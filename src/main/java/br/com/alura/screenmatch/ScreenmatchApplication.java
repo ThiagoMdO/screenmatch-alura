@@ -4,6 +4,7 @@ import br.com.alura.screenmatch.model.dto.DadosEpisodio;
 import br.com.alura.screenmatch.model.dto.DadosSerie;
 import br.com.alura.screenmatch.model.dto.DadosTemporada;
 import br.com.alura.screenmatch.principal.Principal;
+import br.com.alura.screenmatch.principal.Programa1;
 import br.com.alura.screenmatch.services.ConsumoApi;
 import br.com.alura.screenmatch.services.ConverteDados;
 import org.springframework.boot.CommandLineRunner;
@@ -23,8 +24,11 @@ public class ScreenmatchApplication implements CommandLineRunner {
 	@Override
 	public void run(String... args) throws Exception {
 
-		Principal principal = new Principal();
-		principal.exibitMenu();
+		Programa1 programa1 = new Programa1();
+		programa1.executar();
+
+//		Principal principal = new Principal();
+//		principal.exibitMenu();
 
 
 //		ConsumoApi consumoApi = new ConsumoApi();
